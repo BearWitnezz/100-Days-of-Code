@@ -15,13 +15,13 @@ This day has two small programs. The Kanye Quotes app fetches a quote from an AP
 ```mermaid
 flowchart TD
     start([Start]) --> ui["Build the window, canvas, quote text, and Kanye button"]
-    ui --> click["Click the Kanye button to run get_quote()"]
-    click --> get["GET https://api.kanye.rest and save the response"]
+    ui --> clickBtn["Click the Kanye button to run get_quote()"]
+    clickBtn --> get["GET https://api.kanye.rest and save the response"]
     get --> raise["Call raise_for_status so a failed request does not continue"]
     raise --> parse["Turn the response into JSON and pull data['quote']"]
     parse --> show["Put the quote into quote_text with canvas.itemconfig"]
     show --> wait["Wait for the next click"]
-    wait --> click
+    wait --> clickBtn
 ```
 
 **One stage at a time:** write a stage, run it, and make sure it works before you touch the next one. If something breaks, it is almost always in the stage you just wrote.
