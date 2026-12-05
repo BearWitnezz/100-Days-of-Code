@@ -10,8 +10,8 @@ import requests
 from datetime import datetime
 import time
 
-MY_LAT = 34.167839
-MY_LONG = -118.597427
+MY_LAT = 0.0  # your latitude
+MY_LONG = 0.0  # your longitude
 PARAMETERS = {
         "lat": MY_LAT,
         "lng": MY_LONG,
