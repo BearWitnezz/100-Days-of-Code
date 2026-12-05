@@ -22,7 +22,7 @@ flowchart TD
     flash --> wait["window.after schedules get_next_question in 1 second"]
     wait --> more{"still_has_questions?"}
     more -->|yes| show
-    more -->|no| end["Show an end message and disable both buttons"]
+    more -->|no| finish["Show an end message and disable both buttons"]
 ```
 
 **One stage at a time:** write a stage, run it, and make sure it works before you touch the next one. If something breaks, it is almost always in the stage you just wrote.
