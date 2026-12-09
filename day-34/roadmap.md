@@ -16,8 +16,8 @@ flowchart TD
     fetch --> bank["Build a question bank and a QuizBrain"]
     bank --> ui["Create QuizInterface, passing in the quiz brain"]
     ui --> show["get_next_question: unescape and show the next question"]
-    show --> click["Player clicks True or False"]
-    click --> check["check_answer returns True or False"]
+    show --> playerclick["Player clicks True or False"]
+    playerclick --> check["check_answer returns True or False"]
     check --> flash["give_feedback turns the canvas green or red"]
     flash --> wait["window.after schedules get_next_question in 1 second"]
     wait --> more{"still_has_questions?"}
