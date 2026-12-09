@@ -80,7 +80,6 @@ else:
     up_down = "🔻"
 
 total = abs(difference)
-
 percentage = (total / float(yesterday_closing_price)) * 100
 
 send_message = False
@@ -97,9 +96,9 @@ if send_message:
     client = Client(account_sid, auth_token)
     for article in news:
         message = client.messages.create(
-            body="sms_internal_alerts",
-            from_="YOUR_TWILIO_NUMBER",
-            to="YOUR_PHONE_NUMBER",
+            body=article,
+            from_="+17372324091",
+            to="+18187460972",
         )
-        print(article)
-        print(message.status)
+        # print(article)
+        # print(message.status)
